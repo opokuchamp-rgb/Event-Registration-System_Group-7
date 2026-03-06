@@ -1,0 +1,24 @@
+**PROJECT REPORT**
+
+**Project Title:**
+Event Registration System
+
+**Introduction**
+This project is a simple Event Registration System developed as part of the Back-End Web Development course. The main aim of the project is to demonstrate how front-end technologies such as HTML and CSS can work together with back-end programming using PHP. The system allows users to create an account, log in to the system, and view their personal dashboard. It also demonstrates how forms are handled in PHP and how sessions are used to manage user login.
+
+**Features Implemented**
+The system includes several basic features. First, there is a Home Page that introduces the system and provides navigation links to other pages such as registration and login. The design of the page uses HTML5 structure and CSS for styling.
+
+The second feature is the Registration Page. On this page, users can enter their details such as their full name, email, and password. Users are also able to upload a profile picture during registration. The information entered by the user is processed using PHP and stored in a MySQL database.
+
+Another feature is the Login Page which allows registered users to log in using their email and password. If the details entered are correct, the system creates a session for the user and redirects them to the dashboard.
+
+The system also includes a Dashboard Page. This page is only accessible after the user logs in. The dashboard displays a welcome message and the user’s profile picture.
+
+Finally, there is a Logout feature which allows users to safely exit the system. When the logout button is clicked, the session is destroyed and the user is redirected back to the login page.
+
+**Challenges Encountered**
+During the development of this project, a few challenges were encountered. One of the challenges was connecting PHP to the MySQL database correctly. Another challenge was implementing the file upload feature and making sure the uploaded image was saved in the correct folder. There were also some difficulties with session management when trying to redirect users after login. However, these problems were solved through testing the code and correcting small mistakes in the program.
+
+**Conclusion**
+In conclusion, this project helped me understand how a basic web application works. I learned how to connect a website to a database, process form data using PHP, and manage user sessions. The project also helped me improve my understanding of how front-end and back-end technologies work together to create a functional web application.
